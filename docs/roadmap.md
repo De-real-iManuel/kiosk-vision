@@ -1,48 +1,63 @@
 # Kiosk Vision — Delivery Roadmap
 
-## Phase 0 — Challenge setup
-- Establish the independent repository and product documentation.
+The roadmap proves the physical-world commerce proposition in deliberate slices. The SPECS Lens is the first interface, not the boundary of the product vision.
+
+## Phase 0 — Challenge and product foundation
+- Maintain the independent Kiosk Vision repository.
 - Install the official Learn AR with SPECS skill pack on the development PC.
 - Run the official plan-lens workflow in Kiro.
 - Preserve generated devpost planning files.
-- Review the plan against this product definition.
+- Align the Lens plan with the physical-world commerce product definition.
 
-Exit: official planning artifacts exist and the Lens implementation approach is understood.
+**Exit:** official planning artifacts exist and the first Lens experience is understood.
 
-## Phase 1 — Contract and data readiness
-- Inspect current Kiosk Core product/business schemas and MCP tools.
+## Phase 1 — Connect the physical world to Kiosk
+- Inspect current Kiosk Core business and product contracts.
+- Inspect Kiosk MCP discovery and published business capabilities.
 - Verify API behavior and deployed endpoint availability.
-- Document exact request/response contracts and authentication boundaries.
-- Prepare the Emperor's Digital demo catalogue with explicit sample labels.
-- Collect and map product images.
+- Define how a physical target resolves to a business/product identity.
+- Document exact request/response contracts and authorization boundaries.
 
-Exit: product identity, provenance, and integration path are testable without guessing.
+**Exit:** a controlled physical target can resolve to grounded Kiosk business and catalogue context.
 
-## Phase 2 — SPECS Lens prototype
-- Implement one controlled target-resolution journey.
-- Add sparse spatial identity cues and concise voice-led introduction.
-- Add component Q&A and at least one comparison/recommendation path.
+## Phase 2 — Prove the SPECS experience
+- Implement a controlled recognition/resolution journey.
+- Reveal the business/product context with sparse spatial cues.
+- Add voice-led discovery and contextual questions.
+- Demonstrate product exploration and one meaningful merchant-engagement path where supported.
 - Test in Lens Studio Preview and capture evidence.
 
-Exit: core journey works reliably in Preview and passes relevant validation cases.
+**Exit:** the wearer can move from seeing a physical product to discovering its business context and interacting naturally.
 
-## Phase 3 — Web experience
-- Build the independent Kiosk Vision landing page and browser simulation.
-- Reuse data contracts and truth/provenance rules.
-- Label browser simulation and demo catalogue data.
+## Phase 3 — Demonstration business and catalogue
+- Prepare 5–10 clearly labelled Emperor's Digital Ltd demo offerings.
+- Verify any real-model specifications before using them.
+- Collect and map product images with appropriate rights.
+- Keep price, stock, warranty, and fulfilment unavailable until merchant-confirmed.
 
-Exit: reviewers can understand and interact without SPECS hardware.
+**Exit:** the demo feels like a coherent merchant experience without presenting invented data as live commerce.
 
-## Phase 4 — Integration hardening
-- Add a thin Vision service only if needed.
-- Apply authorization, validation, timeouts, logging, and rate limits.
-- Test unavailable data and service failure states.
+## Phase 4 — Independent web experience
+- Build the Kiosk Vision landing page around physical-world commerce.
+- Add a browser-based demonstration of discovery, exploration, and merchant engagement.
+- Reuse shared contracts and data-integrity rules.
+- Clearly label simulated recognition and actions.
 
-## Phase 5 — Submission
-- Run acceptance journeys and record results.
-- Capture required public YouTube demo under two minutes.
+**Exit:** a reviewer can understand and experience the wider product proposition without SPECS hardware.
+
+## Phase 5 — Expand connected commerce
+- Add only the merchant actions supported by verified Kiosk capabilities.
+- Introduce a thin Vision orchestration service only if existing APIs do not provide the required boundary.
+- Harden authorization, validation, timeouts, logging, and rate limits.
+- Treat payment, order confirmation, and fulfilment as authoritative backend workflows, never client-side claims.
+
+**Exit:** the experience can hand users into real supported business workflows safely.
+
+## Phase 6 — Validate and submit
+- Run the acceptance journeys and record results.
+- Capture the required public YouTube demo under two minutes.
 - Confirm repository access and submission requirements.
-- Review claims for accuracy, especially sample data, live integration, and hardware capabilities.
+- Audit all claims about recognition, live data, merchant connection, and transaction status.
 
 ## Guardrails
-Do not prioritize payments, a full merchant portal, universal recognition, or speculative blockchain features before the first product-intelligence journey is demonstrated.
+Do not reduce the product to a laptop comparison assistant. Do not claim universal recognition, live inventory, payment, or fulfilment before those capabilities are implemented and verified. Build the first compelling slice of the larger physical-world commerce experience, then expand.
