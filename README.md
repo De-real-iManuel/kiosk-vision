@@ -1,58 +1,85 @@
 # Kiosk Vision
 
-Kiosk Vision — Product Intelligence is the AR experience layer in the Kiosk ecosystem. It connects a person's view of a real-world product to business product information, explains important details conversationally, and helps the person decide whether a product fits their needs.
+**Kiosk Vision turns the physical world into a connected commerce surface.**
 
-> Status: early development and hackathon prototype planning. Proposed capabilities are not yet deployed.
+It is Kiosk's augmented-reality commerce experience: a new way for people to discover businesses and products around them, understand what they are looking at, interact with merchants, and move naturally from real-world discovery toward a commercial action.
 
-## Product direction
-A person looks at a supported laptop or computing device. Kiosk Vision resolves it using a supported identification method, introduces a few useful facts, and lets the person ask about GPU, CPU, RAM, storage, display, upgradeability, suitability, and comparisons.
+A product is no longer just something a person sees on a shelf, table, showroom floor, or in someone's hands. Through Kiosk Vision, it can become an interactive entry point into the business behind it — its catalogue, product knowledge, services, and commerce capabilities.
 
-The experience is voice-led and progressive: a small visual cue, a short spoken explanation, and deeper detail only when requested.
+> **Status:** Independent product in early development, with a SPECS Lens prototype as the first experience. The broader commerce vision is the product direction, not a claim that every capability is already deployed.
 
-## Principles
-1. Truth before theatre: distinguish verified facts, merchant claims, sample data, and recommendations.
-2. No imaginary X-ray vision: hidden components are explained from verified specifications or clearly labelled illustrations.
-3. Voice first, not voice only: speech is primary; concise visual cues support it. Users can interrupt, repeat, ask for more, or mute.
-4. Progressive disclosure: explain one useful thing at a time.
-5. Independent architecture: keep product/business contracts separate from device-specific Lens adapters.
-6. Explicit data state: distinguish discovered, claimed/verified, connected, and simulated.
+## The vision: commerce begins in the physical world
 
-## Kiosk ecosystem
+Imagine looking at a laptop in a store. Kiosk Vision recognizes the product or its business context and brings the merchant's digital presence into the moment.
+
+The wearer can ask what the product is, hear what matters, explore its components, discover alternatives, understand whether it fits a particular need, ask the business a question, and continue toward the next available action — without leaving the physical environment or searching through disconnected pages.
+
+The same principle extends beyond laptops. A storefront, product, display, menu, service point, or physical business can become a doorway into its Kiosk-powered experience.
+
+**Kiosk Vision is not a specification viewer or a comparison-only application. Product understanding is one capability inside a much larger physical-world commerce experience.**
+
+## What Kiosk Vision brings together
+
+- **See:** connect the physical object or place to a known business or product.
+- **Discover:** reveal the business, its catalogue, offerings, and relevant context.
+- **Understand:** explain products and services through natural, voice-led interaction.
+- **Interact:** let people ask questions and engage with the business's available capabilities.
+- **Decide:** explore options and make informed choices with contextual assistance.
+- **Act:** connect discovery to supported commerce actions such as enquiries, requests, reservations, or orders as those capabilities become available.
+
+The experience should feel immediate and spatial — not like a conventional shopping website pasted onto a pair of glasses.
+
+## The Kiosk ecosystem
+
 | Layer | Responsibility | Position |
 |---|---|---|
 | Kiosk Core | Business discovery and identity | Existing platform |
 | Kiosk MCP | Business-agent connectivity | Existing platform |
 | Kiosk Intelligence | Visual recognition and contextual understanding | Future capability |
 | Kiosk Commerce | Reservations, orders, transactions and rewards | Future capability |
-| Kiosk Vision | AR experience and product intelligence | This project |
+| Kiosk Vision | Physical-world AR discovery and commerce experience | This project |
 
-Kiosk Intelligence and Kiosk Commerce are not assumed to be implemented.
+Kiosk Vision is the experience layer. It connects people in the physical world to the Kiosk business ecosystem. Kiosk Intelligence and Kiosk Commerce are future platform capabilities and must not be represented as already deployed.
 
-## Initial demonstration
-The planned merchant demonstration is Emperor's Digital Ltd, Port Harcourt. Permission has been given to use the business identity. Its catalogue is currently empty, so invented laptop/PC entries must be labelled demo data until the merchant confirms inventory, prices, and claims.
+## First proving ground
+
+The first merchant demonstration is **Emperor's Digital Ltd**, Port Harcourt. Permission has been given to use the business identity. Its catalogue is currently empty, so initial laptop and PC entries will be explicitly marked as demonstration data until the merchant confirms actual products, prices, availability, and claims.
+
+Computing products give us a rich first experience: people can discover a device, hear what makes it distinctive, ask about its components and upgradeability, explore alternatives, and move toward a merchant conversation.
+
+## Experience principles
+
+1. **The physical world is the starting point.** The experience begins with what the person is looking at, not with a search box.
+2. **Commerce, not a spec sheet.** Product explanation supports discovery, interaction, decision, and action.
+3. **Voice-led, spatially aware.** Keep the view clear; reveal the right information at the right moment.
+4. **Truth is foundational.** Distinguish verified facts, merchant-provided information, sample data, and recommendations.
+5. **No fictional perception.** The camera cannot see through an opaque device. Hidden components are explained from verified records or clearly labelled illustrations.
+6. **Open ecosystem.** Keep commerce and business contracts independent of any one wearable platform.
 
 ## Repository map
-- docs/product-definition.md — scope and experience principles
+
+- docs/product-definition.md — physical-world commerce vision and experience
 - docs/architecture.md — proposed boundaries and data flow
 - docs/data-integrity.md — catalogue provenance and claim rules
-- docs/experience-flow.md — Lens and web interaction
+- docs/experience-flow.md — physical-world customer journey
 - docs/validation-plan.md — acceptance journeys
 - docs/roadmap.md — phased delivery
-- devpost/ — reserved for official Learn AR with SPECS generated files; do not fabricate or replace them
+- devpost/ — reserved for official Learn AR with SPECS generated files
 
-## Hackathon setup
+## SPECS development setup
+
 On the development PC:
+
 ```bash
 npx skills add challengepost/learn-specs --all -y
 ```
-Then in Kiro run: Run the plan-lens skill.
-Preserve the generated devpost planning materials. Build using the required CLAD and Lens Studio MCP workflow and validate in Lens Studio Preview.
 
-## Non-goals for the first milestone
-- Universal recognition of every laptop or store.
-- X-ray/internal hardware detection.
-- Treating sample catalogue data as real stock or live pricing.
-- Full merchant portal or payment processing.
-- Claiming browser simulation is equivalent to SPECS hardware.
+Then in Kiro run: `Run the plan-lens skill.`
 
-Implementation choices will be finalized after the official planning output and inspection of current Kiosk API/MCP contracts.
+Preserve the generated `devpost/` planning materials. Build using the required CLAD and Lens Studio MCP workflow and validate in Lens Studio Preview.
+
+## Delivery discipline
+
+The first SPECS build proves a compelling slice of the larger vision. It does not need to implement every commerce capability at once. We will prove the physical-world entry point, product/business context, natural interaction, and a meaningful path to merchant engagement — then expand the connected commerce journey through verified Kiosk capabilities.
+
+The browser experience will make the wider vision explorable while clearly identifying simulated recognition and demonstration data. It is not a claim that a browser can reproduce SPECS hardware.
